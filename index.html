@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Waste Segregation & Recycling System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-logo">
+                    <span class="logo-icon">🌱</span>
+                    <span class="logo-text">SmartWaste</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                    <li><a href="#demo" class="nav-link" data-section="demo">Demo</a></li>
+                    <li><a href="#workflow" class="nav-link" data-section="workflow">How It Works</a></li>
+                    <li><a href="#dashboard" class="nav-link" data-section="dashboard">Dashboard</a></li>
+                    <li><a href="#impact" class="nav-link" data-section="impact">Impact</a></li>
+                    <li><a href="#technical" class="nav-link" data-section="technical">Technical</a></li>
+                </ul>
+                <button class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Landing Page -->
+    <section id="home" class="section section--hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Smart Waste Segregation & Recycling System</h1>
+                    <p class="hero-subtitle">AI-Powered Automated Waste Sorting at Source</p>
+                    <div class="hero-meta">
+                        <span class="hackathon-badge">SUSTAIN-A-THON 2025 - Sharda University</span>
+                        <span class="prize-badge">₹3 Lakhs Prize Pool</span>
+                    </div>
+                    <div class="hero-buttons">
+                        <button class="btn btn--primary btn--lg" data-section="demo">Try Demo</button>
+                        <button class="btn btn--outline btn--lg" data-section="workflow">How It Works</button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="waste-animation">
+                        <div class="waste-item waste-item--plastic">🥤</div>
+                        <div class="waste-item waste-item--organic">🍌</div>
+                        <div class="waste-item waste-item--metal">🥫</div>
+                        <div class="waste-item waste-item--paper">📄</div>
+                    </div>
+                    <div class="sorting-bins">
+                        <div class="bin bin--blue">♻️</div>
+                        <div class="bin bin--green">🌱</div>
+                        <div class="bin bin--black">🗑️</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="problem-section">
+            <div class="container">
+                <h2>The Waste Crisis</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">62M</div>
+                        <div class="stat-label">Tons Generated Annually</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">20%</div>
+                        <div class="stat-label">Properly Segregated</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">70%</div>
+                        <div class="stat-label">Ends in Landfills</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">₹50K+</div>
+                        <div class="stat-label">Crores Lost Value</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="solution-section">
+            <div class="container">
+                <h2>Our Smart Solution</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🤖</div>
+                        <h3>AI-Powered Recognition</h3>
+                        <p>95%+ accuracy in waste classification</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📡</div>
+                        <h3>Multi-Sensor Detection</h3>
+                        <p>Advanced sensing technology</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚙️</div>
+                        <h3>Automated Sorting</h3>
+                        <p>Mechanical precision sorting</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <h3>IoT Connectivity</h3>
+                        <p>Real-time data monitoring</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <h3>User Education</h3>
+                        <p>Instant feedback and tips</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📈</div>
+                        <h3>Scalable Design</h3>
+                        <p>Multiple location deployment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demo Section -->
+    <section id="demo" class="section section--demo hidden">
+        <div class="container">
+            <h2>Interactive Waste Classification Demo</h2>
+            <p class="section-subtitle">Test our AI system by selecting different waste items</p>
+            
+            <div class="demo-interface">
+                <div class="demo-controls">
+                    <h3>Select a Waste Item</h3>
+                    <div class="waste-items-grid">
+                        <button class="waste-item-btn" data-waste="plastic">
+                            <span class="waste-emoji">🥤</span>
+                            <span class="waste-name">Plastic Bottle</span>
+                        </button>
+                        <button class="waste-item-btn" data-waste="food">
+                            <span class="waste-emoji">🍌</span>
+                            <span class="waste-name">Food Waste</span>
+                        </button>
+                        <button class="waste-item-btn" data-waste="metal">
+                            <span class="waste-emoji">🥫</span>
+                            <span class="waste-name">Metal Can</span>
+                        </button>
+                        <button class="waste-item-btn" data-waste="paper">
+                            <span class="waste-emoji">📄</span>
+                            <span class="waste-name">Paper</span>
+                        </button>
+                        <button class="waste-item-btn" data-waste="glass">
+                            <span class="waste-emoji">🍶</span>
+                            <span class="waste-name">Glass Bottle</span>
+                        </button>
+                        <button class="waste-item-btn" data-waste="mixed">
+                            <span class="waste-emoji">🗑️</span>
+                            <span class="waste-name">Mixed Waste</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="demo-scanner">
+                    <div class="scanner-box">
+                        <div class="scanner-content">
+                            <div class="scanner-animation hidden">
+                                <div class="scanner-line"></div>
+                            </div>
+                            <div class="selected-waste" id="selectedWaste">
+                                <div class="placeholder">Select an item to classify</div>
+                            </div>
+                        </div>
+                        <button class="btn btn--primary scan-btn" id="scanBtn" disabled>Scan & Classify</button>
+                    </div>
+                </div>
+
+                <div class="demo-results">
+                    <div class="results-display" id="resultsDisplay">
+                        <h3>Classification Results</h3>
+                        <div class="result-placeholder">Results will appear here after scanning</div>
+                    </div>
+                    <div class="demo-score">
+                        <div class="score-item">
+                            <span class="score-label">Score:</span>
+                            <span class="score-value" id="demoScore">0</span>
+                        </div>
+                        <div class="score-item">
+                            <span class="score-label">Attempts:</span>
+                            <span class="score-value" id="demoAttempts">0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section id="workflow" class="section section--workflow hidden">
+        <div class="container">
+            <h2>How It Works</h2>
+            <p class="section-subtitle">Step-by-step automated waste sorting process</p>
+            
+            <div class="workflow-steps">
+                <div class="workflow-step" data-step="1">
+                    <div class="step-icon">🗑️</div>
+                    <div class="step-content">
+                        <h3>Waste Deposit</h3>
+                        <p>User deposits waste item into smart bin</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">→</div>
+                
+                <div class="workflow-step" data-step="2">
+                    <div class="step-icon">📷</div>
+                    <div class="step-content">
+                        <h3>AI Scanning</h3>
+                        <p>Camera and sensors analyze the waste item</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">→</div>
+                
+                <div class="workflow-step" data-step="3">
+                    <div class="step-icon">🤖</div>
+                    <div class="step-content">
+                        <h3>Classification</h3>
+                        <p>AI determines waste type and category</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">→</div>
+                
+                <div class="workflow-step" data-step="4">
+                    <div class="step-icon">⚙️</div>
+                    <div class="step-content">
+                        <h3>Automated Sorting</h3>
+                        <p>Mechanical system routes to correct bin</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">→</div>
+                
+                <div class="workflow-step" data-step="5">
+                    <div class="step-icon">☁️</div>
+                    <div class="step-content">
+                        <h3>Data Logging</h3>
+                        <p>Information sent to cloud database</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">→</div>
+                
+                <div class="workflow-step" data-step="6">
+                    <div class="step-icon">💡</div>
+                    <div class="step-content">
+                        <h3>User Feedback</h3>
+                        <p>Display shows result and educational tip</p>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="btn btn--primary btn--lg workflow-animate" id="animateBtn">Animate Process</button>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="section section--dashboard hidden">
+        <div class="container">
+            <h2>Real-time Monitoring Dashboard</h2>
+            <p class="section-subtitle">Live data from smart waste segregation systems</p>
+            
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <h3>Today's Statistics</h3>
+                    <div class="daily-stats">
+                        <div class="stat">
+                            <span class="stat-value">156</span>
+                            <span class="stat-label">Total Items</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">89</span>
+                            <span class="stat-label">Recycled</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">34</span>
+                            <span class="stat-label">Composted</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">94%</span>
+                            <span class="stat-label">Accuracy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Bin Fill Levels</h3>
+                    <div class="bin-levels">
+                        <div class="bin-level">
+                            <div class="level-info">
+                                <span class="level-label">Recyclable</span>
+                                <span class="level-percent">67%</span>
+                            </div>
+                            <div class="level-bar">
+                                <div class="level-fill" style="width: 67%; background-color: #2196F3;"></div>
+                            </div>
+                        </div>
+                        <div class="bin-level">
+                            <div class="level-info">
+                                <span class="level-label">Compostable</span>
+                                <span class="level-percent">43%</span>
+                            </div>
+                            <div class="level-bar">
+                                <div class="level-fill" style="width: 43%; background-color: #4CAF50;"></div>
+                            </div>
+                        </div>
+                        <div class="bin-level">
+                            <div class="level-info">
+                                <span class="level-label">Non-Recyclable</span>
+                                <span class="level-percent">28%</span>
+                            </div>
+                            <div class="level-bar">
+                                <div class="level-fill" style="width: 28%; background-color: #FF5722;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-card chart-card">
+                    <h3>Weekly Waste Distribution</h3>
+                    <div class="chart-container" style="position: relative; height: 300px;">
+                        <canvas id="weeklyChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="dashboard-card chart-card">
+                    <h3>Classification Accuracy</h3>
+                    <div class="chart-container" style="position: relative; height: 300px;">
+                        <canvas id="accuracyChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="section section--impact hidden">
+        <div class="container">
+            <h2>Environmental & Economic Impact</h2>
+            <p class="section-subtitle">Calculate the benefits of implementing smart waste segregation</p>
+            
+            <div class="impact-calculator">
+                <div class="calculator-inputs">
+                    <h3>Impact Calculator</h3>
+                    <div class="form-group">
+                        <label class="form-label">Number of Households</label>
+                        <input type="number" class="form-control" id="householdsInput" value="1000" min="1" max="1000000">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Implementation Period (months)</label>
+                        <input type="number" class="form-control" id="periodsInput" value="12" min="1" max="120">
+                    </div>
+                    <button class="btn btn--primary" id="calculateBtn">Calculate Impact</button>
+                </div>
+
+                <div class="impact-results" id="impactResults">
+                    <div class="impact-category">
+                        <h4>Environmental Benefits</h4>
+                        <div class="impact-metrics">
+                            <div class="metric">
+                                <span class="metric-icon">♻️</span>
+                                <div class="metric-content">
+                                    <span class="metric-value" id="wasteReduced">-</span>
+                                    <span class="metric-label">Tons Diverted from Landfills</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-icon">🌱</span>
+                                <div class="metric-content">
+                                    <span class="metric-value" id="carbonSaved">-</span>
+                                    <span class="metric-label">Tons CO₂ Reduced</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-icon">💧</span>
+                                <div class="metric-content">
+                                    <span class="metric-value" id="waterSaved">-</span>
+                                    <span class="metric-label">Liters Water Saved</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="impact-category">
+                        <h4>Economic Benefits</h4>
+                        <div class="impact-metrics">
+                            <div class="metric">
+                                <span class="metric-icon">💰</span>
+                                <div class="metric-content">
+                                    <span class="metric-value" id="costSavings">-</span>
+                                    <span class="metric-label">Municipal Cost Savings</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-icon">📈</span>
+                                <div class="metric-content">
+                                    <span class="metric-value" id="revenueGenerated">-</span>
+                                    <span class="metric-label">Revenue from Recyclables</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-icon">👥</span>
+                                <div class="metric-content">
+                                    <span class="metric-value" id="jobsCreated">-</span>
+                                    <span class="metric-label">Jobs Created</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Section -->
+    <section id="technical" class="section section--technical hidden">
+        <div class="container">
+            <h2>Technical Implementation</h2>
+            <p class="section-subtitle">Hardware specifications, software components, and implementation guide</p>
+            
+            <div class="technical-grid">
+                <div class="tech-card">
+                    <h3>Hardware Components</h3>
+                    <ul class="tech-list">
+                        <li>Arduino Uno/ESP32 - Main Controller</li>
+                        <li>ESP32-CAM - AI Vision System</li>
+                        <li>Ultrasonic Sensor - Level Detection</li>
+                        <li>Servo Motors - Sorting Mechanism</li>
+                        <li>IoT Connectivity - WiFi/GSM Module</li>
+                    </ul>
+                </div>
+
+                <div class="tech-card">
+                    <h3>Software Stack</h3>
+                    <ul class="tech-list">
+                        <li>TensorFlow Lite - AI Model</li>
+                        <li>Arduino IDE - Firmware Development</li>
+                        <li>Firebase - Cloud Database</li>
+                        <li>ThingSpeak - IoT Analytics</li>
+                        <li>Mobile App - User Interface</li>
+                    </ul>
+                </div>
+
+                <div class="tech-card">
+                    <h3>Cost Breakdown</h3>
+                    <div class="cost-tiers">
+                        <div class="cost-tier">
+                            <span class="tier-name">Simplified</span>
+                            <span class="tier-cost">₹15,000-20,000</span>
+                        </div>
+                        <div class="cost-tier">
+                            <span class="tier-name">Advanced</span>
+                            <span class="tier-cost">₹40,000-60,000</span>
+                        </div>
+                        <div class="cost-tier">
+                            <span class="tier-name">Commercial</span>
+                            <span class="tier-cost">₹1,00,000-2,00,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-card">
+                    <h3>Implementation Timeline</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-phase">Phase 1 (1-2 months)</span>
+                            <span class="timeline-desc">Prototype Development</span>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-phase">Phase 2 (2-3 months)</span>
+                            <span class="timeline-desc">AI Model Training</span>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-phase">Phase 3 (1-2 months)</span>
+                            <span class="timeline-desc">System Integration</span>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-phase">Phase 4 (2-3 months)</span>
+                            <span class="timeline-desc">Field Testing & Deployment</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-section">
+                <h3>Key Code Implementation</h3>
+                <div class="code-tabs">
+                    <button class="code-tab active" data-tab="arduino">Arduino Code</button>
+                    <button class="code-tab" data-tab="ai">AI Classification</button>
+                    <button class="code-tab" data-tab="iot">IoT Integration</button>
+                </div>
+                
+                <div class="code-content">
+                    <pre id="code-arduino" class="code-block"><code>// Arduino Main Controller Code
+#include &lt;ESP32CAM.h&gt;
+#include &lt;WiFi.h&gt;
+#include &lt;Servo.h&gt;
+
+Servo sortingServo;
+int trigPin = 9;
+int echoPin = 10;
+
+void setup() {
+  Serial.begin(115200);
+  sortingServo.attach(6);
+  pinMode(trigPin, OUTPUT);
+  pinMode(echoPin, INPUT);
+  
+  // Initialize WiFi connection
+  WiFi.begin(ssid, password);
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(1000);
+    Serial.println("Connecting to WiFi...");
+  }
+}
+
+void loop() {
+  if (detectWaste()) {
+    String wasteType = classifyWaste();
+    sortWaste(wasteType);
+    logData(wasteType);
+  }
+  delay(1000);
+}</code></pre>
+
+                    <pre id="code-ai" class="code-block hidden"><code>// TensorFlow Lite AI Model
+import tensorflow as tf
+import numpy as np
+from PIL import Image
+
+class WasteClassifier:
+    def __init__(self, model_path):
+        self.interpreter = tf.lite.Interpreter(model_path)
+        self.interpreter.allocate_tensors()
+        
+    def classify(self, image_path):
+        image = Image.open(image_path).resize((224, 224))
+        input_data = np.array(image, dtype=np.float32) / 255.0
+        input_data = np.expand_dims(input_data, axis=0)
+        
+        input_details = self.interpreter.get_input_details()
+        output_details = self.interpreter.get_output_details()
+        
+        self.interpreter.set_tensor(input_details[0]['index'], input_data)
+        self.interpreter.invoke()
+        
+        predictions = self.interpreter.get_tensor(output_details[0]['index'])
+        return self.get_waste_category(predictions[0])</code></pre>
+
+                    <pre id="code-iot" class="code-block hidden"><code>// IoT Data Transmission
+#include &lt;WiFiClientSecure.h&gt;
+#include &lt;ArduinoJson.h&gt;
+
+void sendToCloud(String wasteType, float confidence) {
+  if (WiFi.status() == WL_CONNECTED) {
+    WiFiClientSecure client;
+    client.setInsecure();
+    
+    DynamicJsonDocument doc(1024);
+    doc["timestamp"] = millis();
+    doc["waste_type"] = wasteType;
+    doc["confidence"] = confidence;
+    doc["location"] = "Bin_001";
+    
+    String jsonString;
+    serializeJson(doc, jsonString);
+    
+    if (client.connect("api.firebase.com", 443)) {
+      client.println("POST /v1/projects/smart-waste/databases/(default)/documents/waste_logs HTTP/1.1");
+      client.println("Host: api.firebase.com");
+      client.println("Content-Type: application/json");
+      client.println("Content-Length: " + String(jsonString.length()));
+      client.println();
+      client.println(jsonString);
+    }
+  }
+}</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

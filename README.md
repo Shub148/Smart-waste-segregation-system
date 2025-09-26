@@ -1,1 +1,1 @@
-# Smart-waste-segregation-system
+# Ai-powered-based-segregation-system
